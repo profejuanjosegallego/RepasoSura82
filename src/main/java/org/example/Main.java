@@ -47,11 +47,11 @@ public class Main {
 
         //arreglo o lista de valores de servicios públicos (5 meses) -->Integer/Double
         ArrayList<Integer> valorServicios= new ArrayList<>();
-        valorServicios.add("500000");
-        valorServicios.add("300000");
-        valorServicios.add("350000");
-        valorServicios.add("300000");
-        valorServicios.add("380000");
+        valorServicios.add(500000);
+        valorServicios.add(300000);
+        valorServicios.add(350000);
+        valorServicios.add(300000);
+        valorServicios.add(380000);
         System.out.println(valorServicios);
 
     }
